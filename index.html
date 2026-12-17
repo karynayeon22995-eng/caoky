@@ -1,108 +1,254 @@
-<!DOCTYPE html>
-<html lang="vi">
+<!doctype html>
+<html lang="vi" data-lang="vi">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KY — AI Editor & Creative Strategist | Home</title>
-  <meta name="description" content="KY cuts through the AI chaos — teaching you exactly which tools to use, how to use them, and how to build real results in your work." />
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="KY — AI Editor & Creative Strategist" />
-  <meta property="og:description" content="The AI market is overwhelming. KY maps the chaos and teaches you what actually works." />
-  <meta property="og:type" content="website" />
-
-  <!-- Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "KY Studio",
-    "description": "AI Editor & Creative Strategist — AI courses, video editing, and personal branding.",
-    "url": "",
-    "knowsAbout": ["AI Content Production", "Video Editing", "Automation", "Brand Building"]
-  }
-  </script>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Dương Lê Cao Kỳ — Video Editor &amp; Content Producer</title>
+  <meta name="description" content="Dương Lê Cao Kỳ — Video Editor & Content Producer. Storytelling & vlog, nội dung tài chính/crypto, và sản xuất có AI hỗ trợ. Giới thiệu kèm sản phẩm.">
+  <meta property="og:title" content="Dương Lê Cao Kỳ — Video Editor & Content Producer">
+  <meta property="og:description" content="Storytelling & vlog, nội dung tài chính/crypto, và sản xuất có AI hỗ trợ.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%232457ff' d='M4 0h24v4h4v24h-4v4H4v-4H0V4h4z'/%3E%3Cpath fill='white' d='M8 8h4v8h4v-4h4V8h4v4h-4v4h-4v4h4v4h-4v-4h-4v4H8zm16 12h4v4h-4z'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="home/theme.css">
+  <link rel="stylesheet" href="home/home.css">
 </head>
-<body>
+<body class="pixel-page">
+  <div class="page-pattern" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">
+    <span lang="vi">Chuyển đến nội dung chính</span><span lang="en">Skip to main content</span>
+  </a>
 
-  <!-- Preloader -->
-  <div class="preloader" id="preloader" aria-hidden="true">
-    <div class="preloader-logo"><img src="logos/cky-logo.webp" alt="CKY" /></div>
-  </div>
-
-  <!-- Skip Navigation -->
-  <a href="#hero" class="skip-nav">Skip to main content</a>
-
-  <!-- Page Transition Overlay -->
-  <div class="page-transition-overlay" id="pageTransition" aria-hidden="true"></div>
-
-  <!-- NAVIGATION -->
-  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
-    <div class="nav-container">
-      <a href="index.html" class="nav-logo">
-        <img src="logos/cky-logo.webp" alt="CKY" class="nav-logo-img" />
+  <!-- ============ TOP BAR ============ -->
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="Dương Lê Cao Kỳ">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Cao Kỳ</span>
       </a>
-      <div class="nav-notif" id="navNotif"></div>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="about.html" class="nav-link">About</a></li>
-        <li><a href="courses.html" class="nav-link">Courses</a></li>
-      </ul>
-      <button class="hamburger" id="hamburger" aria-label="Menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
 
-  <!-- HERO — PAIN POINT -->
-  <section class="hero hero-simple" id="hero">
-    <!-- Background orbs -->
-    <div class="hero-orb orb-1" aria-hidden="true"></div>
-    <div class="hero-orb orb-2" aria-hidden="true"></div>
-    <div class="hero-orb orb-3" aria-hidden="true"></div>
+      <nav class="topbar-nav" aria-label="Sections">
+        <a href="#about" data-spy="about"><span lang="vi">Giới thiệu</span><span lang="en">About</span></a>
+        <a href="#storytelling" data-spy="storytelling">Storytelling</a>
+        <a href="#finance" data-spy="finance"><span lang="vi">Tài chính</span><span lang="en">Finance</span></a>
+        <a href="#ai" data-spy="ai">AI</a>
+        <a href="#contact" data-spy="contact"><span lang="vi">Liên hệ</span><span lang="en">Contact</span></a>
+      </nav>
 
-    <div class="container">
-      <div class="hs-grid">
-
-        <!-- LEFT: Pain zone -->
-        <div class="hs-left">
-          <p class="hs-pains-label">The AI world right now</p>
-          <ul class="hs-pains" aria-label="Common AI frustrations">
-            <li>Hundreds of new tools drop every single week</li>
-            <li>Nobody can explain which ones actually matter</li>
-            <li>You've watched tutorials — still feel behind</li>
-            <li>Everyone talks AI. Nobody shows you <em>how</em>.</li>
+      <div class="topbar-actions">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" data-set-lang="vi" aria-pressed="true">VI</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <details class="cv-menu">
+          <summary class="btn btn-ghost"><span lang="vi">Tải CV</span><span lang="en">CV</span> <span aria-hidden="true">▾</span></summary>
+          <ul>
+            <!-- TODO(input): chốt các phiên bản CV và thay bằng file PDF công khai (không địa chỉ/ngày sinh) -->
+            <li><a href="cv-web/dist/vlog.html">Vlog &amp; Storytelling</a></li>
+            <li><a href="cv-web/dist/phillip.html">Personal Storytelling (EN)</a></li>
+            <li><a href="cv-web/dist/index.html">Producer AI</a></li>
           </ul>
-        </div>
-
-        <!-- DIVIDER -->
-        <div class="hs-divider-line" aria-hidden="true"></div>
-
-        <!-- RIGHT: Solution -->
-        <div class="hs-right">
-          <h1 class="hs-headline">
-            You see the<br>opportunity.<br>
-            <span class="hs-em">You just don't know<br>where to start.</span>
-          </h1>
-          <p class="hs-desc">
-            KY maps the chaos — teaching you the exact tools, workflows, and strategies that move the needle in your real work.
-          </p>
-          <div class="hs-cta">
-            <a href="courses.html" class="btn-primary">Find Your Path &rarr;</a>
-            <a href="about.html" class="btn-secondary">About KY</a>
-          </div>
-        </div>
-
+        </details>
+        <a class="btn btn-primary" href="#contact">Hire me</a>
       </div>
     </div>
-  </section>
+  </header>
 
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
-  <script defer src="main.js"></script>
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero wrap" id="top" aria-labelledby="name">
+      <div class="hero-text">
+        <p class="eyebrow">VIDEO EDITOR · CONTENT PRODUCER</p>
+        <h1 id="name">Dương Lê<br>Cao Kỳ</h1>
+        <!-- TODO(input): câu định vị VI + EN -->
+        <p class="lead" lang="vi">Mình biến footage thô thành những câu chuyện khiến người xem ở lại đến cuối: từ vlog, kênh tài chính đến quy trình sản xuất có AI hỗ trợ.</p>
+        <p class="lead" lang="en">I turn raw footage into stories people stay for: from vlogs and finance channels to AI-assisted production.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#storytelling"><span lang="vi">Xem sản phẩm</span><span lang="en">See my work</span> <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-ghost" href="#contact"><span lang="vi">Liên hệ</span><span lang="en">Get in touch</span></a>
+        </div>
+      </div>
+      <figure class="hero-portrait">
+        <img src="home/portrait.webp" alt="Dương Lê Cao Kỳ" width="1200" height="1800" fetchpriority="high">
+        <figcaption>DƯƠNG LÊ CAO KỲ<span>HO CHI MINH CITY</span></figcaption>
+      </figure>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="block about wrap" id="about" aria-labelledby="about-title">
+      <header class="block-head">
+        <span class="block-index">00</span>
+        <h2 id="about-title"><span lang="vi">Giới thiệu</span><span lang="en">About me</span></h2>
+      </header>
+      <!-- TODO(input): đoạn "Về tôi" của bạn -->
+      <div class="about-body">
+        <p lang="vi">Mình là editor với hơn 4 năm làm video. Mình học dựng bài bản từ nền tảng Premiere Pro, chỉnh màu và kể chuyện, rồi áp dụng vào vlog, kênh tài chính và các dự án có AI hỗ trợ.</p>
+        <p lang="en">I'm a video editor with 4+ years of experience. I learned editing from the fundamentals: Premiere Pro, color grading, and storytelling, and apply them to vlogs, finance channels, and AI-assisted projects.</p>
+        <ul class="chips" aria-label="Tools">
+          <li>Adobe Premiere Pro</li>
+          <li>After Effects</li>
+          <li>DaVinci Resolve</li>
+          <li>CapCut</li>
+          <li><span lang="vi">Các công cụ AI</span><span lang="en">AI tools</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SKILL 1: STORYTELLING & VLOG ============ -->
+    <section class="block skill wrap" id="storytelling" aria-labelledby="story-title">
+      <header class="block-head">
+        <span class="block-index">01</span>
+        <h2 id="story-title">Storytelling &amp; Vlog</h2>
+      </header>
+      <p class="skill-lead" lang="vi">Tìm câu chuyện trong footage thô, xây hook, nhịp và cao trào để video dài vẫn giữ được người xem.</p>
+      <p class="skill-lead" lang="en">Finding the story in raw footage, then building the hook, pacing, and payoff so long videos hold attention.</p>
+
+      <div class="work-list">
+        <div class="work">
+          <article class="xp">
+            <p class="xp-date">2023 — 2025</p>
+            <h3>Ngô Thiệu Vinh YouTube</h3>
+            <p class="xp-role">Vlog Editor &amp; Story Editor</p>
+            <ul>
+              <li lang="vi">Dựng vlog du lịch, đời sống, karate dài 13–21 phút.</li>
+              <li lang="en">Edited 13–21 minute travel, life, and karate vlogs.</li>
+              <li lang="vi">Footage không có kịch bản: tự dựng mạch truyện, xây hook; có video tự viết hook để bạn ấy đọc.</li>
+              <li lang="en">No fixed script: built the storyline from footage and wrote hooks for some videos.</li>
+            </ul>
+            <a class="xp-link" href="https://www.youtube.com/@ngothieuvinh" target="_blank" rel="noopener noreferrer">@ngothieuvinh ↗</a>
+          </article>
+          <div class="video-groups" data-work-videos="vinh"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILL 2: FINANCE & CRYPTO ============ -->
+    <section class="block skill wrap" id="finance" aria-labelledby="finance-title">
+      <header class="block-head">
+        <span class="block-index">02</span>
+        <h2 id="finance-title"><span lang="vi">Nội dung tài chính &amp; crypto</span><span lang="en">Finance &amp; crypto content</span></h2>
+      </header>
+      <p class="skill-lead" lang="vi">Biến chủ đề tài chính, đầu tư và crypto thành nội dung dễ hiểu cho khán giả phổ thông.</p>
+      <p class="skill-lead" lang="en">Turning finance, investing, and crypto topics into content that general audiences can follow.</p>
+
+      <div class="work-list">
+        <div class="work">
+          <article class="xp">
+            <p class="xp-date">2024 — <span lang="vi">Nay</span><span lang="en">Present</span></p>
+            <h3>Thanh Cong – TC YouTube</h3>
+            <p class="xp-role"><span lang="vi">Video Editor · tài chính cá nhân</span><span lang="en">Video Editor · personal finance</span></p>
+            <ul>
+              <li lang="vi">Dựng video 18–24 phút về tài chính cá nhân, biến chủ đề nặng nghiên cứu thành câu chuyện dễ theo dõi.</li>
+              <li lang="en">Edit 18–24 minute personal finance videos that turn research-heavy topics into easy-to-follow stories.</li>
+              <li lang="vi">Cắt bản ngắn cho mạng xã hội.</li>
+              <li lang="en">Cut short-form versions for social platforms.</li>
+            </ul>
+            <a class="xp-link" href="https://www.youtube.com/@ThanhCongTC" target="_blank" rel="noopener noreferrer">@ThanhCongTC ↗</a>
+          </article>
+          <div class="video-groups" data-work-videos="tc"></div>
+        </div>
+
+        <div class="work">
+          <article class="xp">
+            <p class="xp-date">2024 — 2025</p>
+            <h3>Anita Space · onchain.kidz</h3>
+            <p class="xp-role">Video Editor</p>
+            <ul>
+              <li lang="vi">Video ngắn giải thích DeFi, staking, order book, slippage.</li>
+              <li lang="en">Short videos explaining DeFi, staking, order books, and slippage.</li>
+            </ul>
+            <a class="xp-link" href="https://www.tiktok.com/@onchain.kidz" target="_blank" rel="noopener noreferrer">@onchain.kidz ↗</a>
+          </article>
+          <div class="video-groups" data-work-videos="kidz"></div>
+        </div>
+
+        <div class="work">
+          <article class="xp">
+            <h3>JupiterZone</h3>
+            <p class="xp-role">Video Editor</p>
+            <ul>
+              <li lang="vi">Video ngắn về crypto và Web3: chọn ví, x402, stablecoin.</li>
+              <li lang="en">Short videos on crypto and Web3: wallets, x402, and stablecoins.</li>
+            </ul>
+            <a class="xp-link" href="https://www.tiktok.com/@jupiter.zone" target="_blank" rel="noopener noreferrer">@jupiter.zone ↗</a>
+          </article>
+          <div class="video-groups" data-work-videos="jupiter"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILL 3: AI PRODUCTION ============ -->
+    <section class="block skill wrap" id="ai" aria-labelledby="ai-title">
+      <header class="block-head">
+        <span class="block-index">03</span>
+        <h2 id="ai-title">AI Production &amp; Workflow</h2>
+      </header>
+      <p class="skill-lead" lang="vi">Dùng thành thạo các công cụ AI hiện có để rút ngắn thời gian sản xuất, mà vẫn giữ câu chuyện là trung tâm.</p>
+      <p class="skill-lead" lang="en">Using today's AI tools to shorten production time while keeping the story at the center.</p>
+
+      <div class="work-list">
+        <div class="work">
+          <article class="xp">
+            <p class="xp-date">09/2025 — 07/2026</p>
+            <h3>Mekonglink</h3>
+            <p class="xp-role">AI Media &amp; Workflow Producer</p>
+            <ul>
+              <li lang="vi">Xây quy trình sản xuất có AI từ kịch bản, hình ảnh, âm thanh đến video, giảm 60% thời gian.</li>
+              <li lang="en">Built an AI-assisted pipeline from scripts, images, and audio to video, cutting production time by 60%.</li>
+            </ul>
+          </article>
+          <div class="video-groups" data-work-videos="asean"></div>
+        </div>
+
+        <div class="work">
+          <article class="xp">
+            <p class="xp-date">10/2025 — <span lang="vi">Nay</span><span lang="en">Present</span></p>
+            <h3>Lac Legacy</h3>
+            <p class="xp-role">Freelance</p>
+            <ul>
+              <li lang="vi">Hình ảnh và video quảng bá có AI hỗ trợ cho dự án bất động sản; xây website trong 4 tháng.</li>
+              <li lang="en">AI-assisted visuals and promo videos for a real estate project; built the website in 4 months.</li>
+            </ul>
+            <a class="xp-link" href="https://laclegacy.com/" target="_blank" rel="noopener noreferrer">laclegacy.com ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="block contact wrap" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <header class="block-head">
+          <span class="block-index">04</span>
+          <h2 id="contact-title"><span lang="vi">Làm việc cùng mình</span><span lang="en">Work with me</span></h2>
+        </header>
+        <!-- TODO(input): kênh liên hệ, có ghi rate hay chỉ "liên hệ báo giá" -->
+        <p class="skill-lead" lang="vi">Mình nhận job freelance dựng vlog, video tài chính và video ngắn. Gửi mình brief hoặc link kênh của bạn.</p>
+        <p class="skill-lead" lang="en">I take freelance work on vlogs, finance videos, and short-form. Send me a brief or your channel link.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:kyduonglecao@gmail.com">kyduonglecao@gmail.com</a>
+          <a class="btn btn-ghost" href="tel:+84869303154">Zalo / Phone: 0869 303 154</a>
+        </div>
+        <ul class="social-links" aria-label="Social">
+          <li><a href="https://www.facebook.com/Kary2000/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="https://www.tiktok.com/@duonglecaoky" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+          <li><a href="https://www.tiktok.com/@dl.caoky" target="_blank" rel="noopener noreferrer">TikTok · Kỳ Trải Nghiệm</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Dương Lê Cao Kỳ</p>
+      <p><a href="#top"><span lang="vi">Lên đầu trang</span><span lang="en">Back to top</span> ↑</a></p>
+    </div>
+  </footer>
+
+  <script src="home/home-data.js"></script>
+  <script src="home/home.js"></script>
 </body>
 </html>
