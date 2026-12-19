@@ -1,6 +1,39 @@
 // Selected public videos. Edit these entries to update the portfolio.
 const portfolioVideos = [
   {
+    "channel": "tratroc",
+    "platform": "tiktok",
+    "id": "1R6XgTjmu0x_7H8Gw6w3Zo1jldF8Kd6XI",
+    "driveId": "1R6XgTjmu0x_7H8Gw6w3Zo1jldF8Kd6XI",
+    "title": "Rating sports",
+    "originalTitle": "Chấm điểm thể thao",
+    "duration": "",
+    "url": "https://drive.google.com/file/d/1R6XgTjmu0x_7H8Gw6w3Zo1jldF8Kd6XI/view",
+    "thumbnail": "https://drive.google.com/thumbnail?id=1tbsQl40k9mIf8F_1f_RPD-2vU29d9ALa&sz=w720"
+  },
+  {
+    "channel": "tratroc",
+    "platform": "tiktok",
+    "id": "12gMkl1PeOo2fl3mXYWjnycfDe_AKDeFq",
+    "driveId": "12gMkl1PeOo2fl3mXYWjnycfDe_AKDeFq",
+    "title": "Off to the hair salon",
+    "originalTitle": "Đi làm tóc",
+    "duration": "",
+    "url": "https://drive.google.com/file/d/12gMkl1PeOo2fl3mXYWjnycfDe_AKDeFq/view",
+    "thumbnail": "https://drive.google.com/thumbnail?id=12gMkl1PeOo2fl3mXYWjnycfDe_AKDeFq&sz=w720"
+  },
+  {
+    "channel": "tratroc",
+    "platform": "tiktok",
+    "id": "1G55RuHY68unsTnFgegLks2KbXHGp1kP8",
+    "driveId": "1G55RuHY68unsTnFgegLks2KbXHGp1kP8",
+    "title": "Phu Quoc recap",
+    "originalTitle": "Recap Phú Quốc",
+    "duration": "",
+    "url": "https://drive.google.com/file/d/1G55RuHY68unsTnFgegLks2KbXHGp1kP8/view",
+    "thumbnail": "https://drive.google.com/thumbnail?id=1G55RuHY68unsTnFgegLks2KbXHGp1kP8&sz=w720"
+  },
+  {
     "channel": "jpc",
     "platform": "tiktok",
     "id": "7238419706036669697",

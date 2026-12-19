@@ -3,6 +3,7 @@
   const channels = {
     tc: 'Thanh Cong – TC',
     vinh: 'Ngô Thiệu Vinh',
+    tratroc: 'Tra & Trọc',
     kidz: 'onchain.kidz',
     jupiter: 'JupiterZone',
     jpc: 'FG Care · JPC Official',
@@ -30,6 +31,8 @@
     cover.dataset.videoId = video.id;
     cover.setAttribute('aria-label', 'Watch ' + video.title);
     const image = element('img');
+    // Drive refuses thumbnail requests that carry another site's referrer
+    if (video.driveId) image.referrerPolicy = 'no-referrer';
     image.src = video.thumbnail;
     image.alt = '';
     image.loading = index < 3 ? 'eager' : 'lazy';
@@ -63,10 +66,13 @@
     dialog.classList.toggle('is-vertical', vertical);
     document.querySelector('#player-title').textContent = video.title;
     document.querySelector('#player-channel').textContent = channels[video.channel] + ' / Video editing';
-    document.querySelector('#watch-original').href = video.url;
+    const original = document.querySelector('#watch-original');
+    original.href = video.url;
+    original.firstChild.textContent = video.driveId ? 'Open on Google Drive ' : 'Watch on the original channel ';
     const frame = element('iframe');
     frame.title = video.title;
-    frame.src = vertical
+    if (video.driveId) frame.src = 'https://drive.google.com/file/d/' + video.driveId + '/preview';
+    else frame.src = vertical
       ? 'https://www.tiktok.com/player/v1/' + video.id + '?autoplay=1&rel=0'
       : 'https://www.youtube.com/embed/' + video.id + '?autoplay=1&rel=0';
     frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
